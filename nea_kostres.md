@@ -1,0 +1,1 @@
+Sem Nea Kostreš, sem ustanovljiteljica podjetja.
