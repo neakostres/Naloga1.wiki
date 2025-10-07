@@ -1,0 +1,1 @@
+Sem Muhamed Husejnović, sem električar.
